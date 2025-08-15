@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_trending" android:title="Trending" android:icon="@android:drawable/ic_menu_today"/>
+    <item android:id="@+id/menu_movies" android:title="Popular (Film)" android:icon="@android:drawable/ic_menu_slideshow"/>
+    <item android:id="@+id/menu_tv" android:title="Popular (Serier)" android:icon="@android:drawable/ic_menu_week"/>
+    <item android:id="@+id/menu_favs" android:title="Favoritter" android:icon="@android:drawable/star_big_on"/>
+</menu>
